@@ -1,14 +1,10 @@
 # MAPS
 
-**MAPS (Multidimensional Analytical Processing System)** is a practical framework for exploring ideas, understanding information, solving problems, and making decisions. It gives you a structured way to map what you know, examine perspectives, test conclusions, and decide what to do next.
+**MAPS (Multidimensional Analytical Processing System) is the lightweight, quick-start guide within S.T.A.R.Tbox.** It offers a simple structure for exploring ideas, organizing information, testing perspectives, and deciding what to do next—an ultra-light guide to the thinking process before or alongside use of the larger software platform.
 
-MAPS was developed by Marguerite Apôtre from her work in writing stories, research, and developing new resources. It can be used for research, creative development, business and organizational planning, professional development, and improving the tools you use to think through a problem.
+MAPS was developed by Marguerite Apôtre through her work in writing, research, and resource development. It can support research, creative development, business and organizational planning, professional development, and collaborative problem-solving.
 
-## What MAPS is for
-
-Use MAPS when a question or decision has enough moving parts that you need a clear way to organize it. Start with what you know, identify what you need to learn, and revisit earlier work when new information changes the picture.
-
-MAPS is a lightweight tool you can use now. It is also a precursor to **Start Box**, a more robust system that is still in development. MAPS is not a replacement for Start Box: it provides a simpler structure for complex ideation and decision-making, and is intended to remain useful for lighter work after Start Box is established.
+> For the complete project mission, current S.T.A.R.Tbox status, related repositories, and the shared project license, visit the [S.T.A.R.Tbox project gateway](https://github.com/ysslincofficial/STARTbox-Current-Focus).
 
 ## The MAPS process
 
@@ -22,10 +18,10 @@ The process is iterative: return to mapping, adjust the inquiry, and repeat as n
 
 ### Supporting tools
 
-- **Blueprint Inspector** helps you check whether you are looking in the right places, using suitable tools, or need to change the approach.
+- **Blueprint Inspector** helps check whether you are looking in the right places, using suitable tools, or need to change the approach.
 - **CCTAR** helps develop an inquiry through corrections, clarifications, triggers, additions, and resonance.
 - **Pivots** provide a way to change the framework, object, mode, or domain when the work needs a different direction.
-- **Information Status and Information Placement** help keep track of the status of information and where it belongs in the work.
+- **Information Status and Information Placement** help track the status of information and where it belongs in the work.
 
 ## Get started
 
@@ -45,10 +41,6 @@ Give your AI assistant the current MAPS HTML guide as context. Introduce your su
 
 - `MAPS Prototype 2.html` — the complete visual guide and working MAPS reference.
 
-## Feedback and contributions
+## Feedback and license
 
-If you need help understanding or using the guide, have feedback, or would like to contribute, you can open a GitHub issue or submit a pull request. Contributions will be credited.
-
-## Credits and license
-
-MAPS was created by Marguerite Apôtre. The project is available under the [MIT License](LICENSE), which permits use, modification, and redistribution, including for commercial purposes, subject to the license terms. The license applies to the project materials; consulting or other services are separate and are not included.
+For feedback or contributions, open an issue or pull request in this repository. Original MAPS materials are covered by the single [STARTbox project MIT License](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/LICENSE). Third-party materials retain their own license terms.
