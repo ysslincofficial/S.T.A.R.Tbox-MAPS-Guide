@@ -31,4 +31,4 @@ The process is iterative: revisit the mapping as new information changes the pic
 
 Give an AI assistant the current HTML guide as context. Ask it to begin with Mapping, distinguish facts from interpretation and uncertainty, and update earlier work when new information changes it. Review its output and verify information against reliable sources; do not treat AI-generated analysis as verified fact. Some questions require a qualified expert.
 
-The guide is licensed under the single [STARTbox project MIT License](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/LICENSE). Third-party materials retain their own terms.
+Original MAPS materials are covered by the [STARTbox project MIT License](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/LICENSE) to the extent YSSL Inc. owns or is authorized to license them. Third-party materials retain their own terms.
