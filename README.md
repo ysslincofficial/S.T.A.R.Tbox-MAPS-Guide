@@ -33,6 +33,10 @@ Give an AI assistant the current HTML guide as context. Ask it to begin with Map
 
 Original MAPS materials are covered by the [STARTbox project MIT License](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/LICENSE) to the extent YSSL Inc. owns or is authorized to license them. Third-party materials retain their own terms.
 
-## Support this work
+## What support enables
 
-Support the development of YSSL projects through [GitHub Sponsors](https://github.com/sponsors/ysslincofficial).
+Support helps us improve and maintain MAPS as a lightweight analysis guide, refine its supporting tools, and connect this practical resource to the broader S.T.A.R.Tbox work. The guide is usable on its own while the wider platform remains in development.
+
+We share what is working, what remains experimental, and what we are working toward.
+
+**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
