@@ -1,6 +1,6 @@
 # MAPS Guide
 
-MAPS is is a lightweight, analysis tool you can use right now while S.T.A.R.Tbox is in development. For the broader project mission and related repositories, see the [S.T.A.R.Tbox project overview](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/PROJECT_OVERVIEW.md).
+MAPS is a lightweight analysis guide available as a standalone HTML file while the S.T.A.R.Tbox software is in development. This repository contains the guide, not the software platform. For the broader mission and related repositories, see the [S.T.A.R.Tbox project overview](https://github.com/ysslincofficial/S.T.A.R.Tbox-Current-Focus/blob/main/PROJECT_OVERVIEW.md).
 
 ## Open the guide
 
@@ -31,12 +31,13 @@ The process is iterative: revisit the mapping as new information changes the pic
 
 Give an AI assistant the current HTML guide as context. Ask it to begin with Mapping, distinguish facts from interpretation and uncertainty, and update earlier work when new information changes it. Review its output and verify information against reliable sources; do not treat AI-generated analysis as verified fact. Some questions require a qualified expert.
 
-Original MAPS materials are covered by the [STARTbox project MIT License](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/LICENSE) to the extent YSSL Inc. owns or is authorized to license them. Third-party materials retain their own terms.
-
 ## What support enables
 
-Support helps us improve and maintain MAPS as a lightweight analysis guide, refine its supporting tools, and connect this practical resource to the broader S.T.A.R.Tbox work. The guide is usable on its own while the wider platform remains in development.
+Support helps maintain MAPS as a standalone guide, improve its practical tools, and connect it to the broader S.T.A.R.Tbox work. The HTML guide is available now; the larger software platform remains in development.
 
 We share what is working, what remains experimental, and what we are working toward.
 
 **[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
+## License
+
+Original MAPS materials are covered by the [STARTbox project MIT License](https://github.com/ysslincofficial/S.T.A.R.Tbox-Current-Focus/blob/main/LICENSE) to the extent YSSL Inc. owns or is authorized to license them. Third-party materials retain their own terms.
