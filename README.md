@@ -1,6 +1,6 @@
 # MAPS Guide
 
-MAPS is the lightweight, quick-start guide within S.T.A.R.Tbox. For the broader project mission and related repositories, see the [S.T.A.R.Tbox project overview](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/PROJECT_OVERVIEW.md).
+MAPS is is a lightweight, analysis tool you can use right now while S.T.A.R.Tbox is in development. For the broader project mission and related repositories, see the [S.T.A.R.Tbox project overview](https://github.com/ysslincofficial/STARTbox-Current-Focus/blob/main/PROJECT_OVERVIEW.md).
 
 ## Open the guide
 
